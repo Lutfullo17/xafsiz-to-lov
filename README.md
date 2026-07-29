@@ -2,7 +2,6 @@
 
 Bu Django REST Framework asosidagi o'quv loyihasi: foydalanuvchi telefonini OTP orqali tasdiqlaydi, karta bilan tizimga kiradi va karta-karta yoki merchant to'lovini ikki bosqichda bajaradi. Loyiha amaliyot suhbatida arxitektura, xavfsizlik va tranzaksiya yaxlitligini ko'rsatish uchun tuzilgan.
 
-> Bu demo loyiha. Haqiqiy bank tizimi sifatida ishlatishdan oldin sertifikatlangan to'lov provayderi, HSM, PCI DSS nazoratlari, SMS/e-mail provayderi va production infratuzilmasi kerak bo'ladi.
 
 ## Asosiy imkoniyatlar
 
